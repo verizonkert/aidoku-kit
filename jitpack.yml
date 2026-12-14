@@ -3,4 +3,4 @@ jdk:
 before_install:
   - sdkmanager "ndk;27.0.12077973" "cmake;3.22.1" || true
 install:
-  - ./gradlew :aidoku-kit:publishToMavenLocal
+  - gradle :aidoku-kit:publishToMavenLocal --no-daemon
