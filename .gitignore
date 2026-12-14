@@ -1,0 +1,25 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+*.hprof
+
+# Android / NDK / CMake
+.cxx/
+**/.cxx/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+*.so
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Sample app (local only)
+sample/
